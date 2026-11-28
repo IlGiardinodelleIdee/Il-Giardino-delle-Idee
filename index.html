@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Il Giardino delle Idee | Doposcuola, Laboratori ed Eventi a Bari</title>
+    <meta name="description" content="Il Giardino delle Idee a Catino - Santo Spirito (Bari): doposcuola, supporto allo studio, laboratori creativi di arte ed eventi privati su richiesta.">
+    <!-- Dati strutturati per Google (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Il Giardino delle Idee",
+      "description": "Doposcuola, supporto allo studio, laboratori creativi di arte per singoli o piccoli gruppi ed eventi privati su richiesta a Catino - Santo Spirito, Bari.",
+      "url": "https://ilgiardinodelleidee.github.io/",
+      "telephone": "+393462459905",
+      "email": "info.giardinodelleidee@gmail.com",
+      "vatID": "09113700729",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Viale Caravella 17-19",
+        "addressLocality": "Bari",
+        "addressRegion": "BA",
+        "postalCode": "70127",
+        "addressCountry": "IT"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Bari"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "15:00",
+          "closes": "19:30"
+        }
+      ],
+      "sameAs": [
+        "https://wa.me/393462459905"
+      ]
+    }
+    </script>
+    <!-- Font Google arrotondati e accoglienti -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Palette colori estratta dalle tue immagini */
+            --mint: #89C9A3;
+            --mint-light: #EBF7F0;
+            --yellow: #FDF099;
+            --yellow-soft: #FFFBE0;
+            --pink: #F5A3B8;
+            --lime: #C3DF8D;
+            --orange: #F9BE7C;
+            --coral: #EC4557;
+            --purple: #A593CB;
+            --blue: #BCE4EE;
+            --dark: #232825;
+            --text: #3B423E;
+            --white: #FFFFFF;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Nunito', sans-serif;
+            color: var(--text);
+            background-color: #FCFDFB;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, .nav-links a, .btn {
+            font-family: 'Fredoka', sans-serif;
+        }
+
+        /* Navbar */
+        header {
+            background-color: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(8px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid var(--mint);
+            padding: 0.7rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+        }
+
+        .logo-link {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .logo-img {
+            height: 58px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1.5rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            font-size: 1.05rem;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--coral);
+        }
+
+        .btn-nav {
+            background-color: var(--mint);
+            color: var(--dark) !important;
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            border: 2px solid var(--dark);
+            box-shadow: 2px 3px 0px var(--dark);
+            transition: transform 0.15s;
+        }
+
+        .btn-nav:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--yellow-soft) 0%, var(--mint-light) 100%);
+            padding: 4rem 5% 5rem;
+            border-bottom: 3px solid var(--dark);
+        }
+
+        .hero-container {
+            max-width: 1150px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .badge-hero {
+            display: inline-block;
+            background-color: var(--yellow);
+            color: var(--dark);
+            font-family: 'Fredoka', sans-serif;
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            border: 2px solid var(--dark);
+            font-size: 0.95rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.2rem, 4vw, 3.2rem);
+            color: var(--dark);
+            line-height: 1.15;
+            margin-bottom: 1.2rem;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            margin-bottom: 2rem;
+            color: var(--text);
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.85rem 1.7rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border: 2.5px solid var(--dark);
+            box-shadow: 4px 4px 0px var(--dark);
+            transition: all 0.15s ease;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 6px 6px 0px var(--dark);
+        }
+
+        .btn-whatsapp {
+            background-color: var(--mint);
+            color: var(--dark);
+        }
+
+        .btn-secondary {
+            background-color: var(--white);
+            color: var(--dark);
+        }
+
+        .hero-visual {
+            text-align: center;
+            position: relative;
+        }
+
+        .mascotte-img {
+            max-width: 100%;
+            width: 390px;
+            height: auto;
+            filter: drop-shadow(0 12px 20px rgba(0,0,0,0.08));
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Sezioni generiche */
+        section {
+            padding: 4.5rem 5%;
+            max-width: 1150px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title span {
+            display: inline-block;
+            padding: 0.3rem 0.9rem;
+            border-radius: 50px;
+            border: 2px solid var(--dark);
+            font-family: 'Fredoka', sans-serif;
+            font-size: 0.9rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .section-title h2 {
+            font-size: clamp(1.8rem, 3vw, 2.5rem);
+            color: var(--dark);
+        }
+
+        /* Chi Siamo & Attività */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.8rem;
+        }
+
+        .card {
+            background: var(--white);
+            border: 2.5px solid var(--dark);
+            border-radius: 24px;
+            padding: 2rem;
+            box-shadow: 5px 5px 0px var(--dark);
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+        }
+
+        .card-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 16px;
+            border: 2px solid var(--dark);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.7rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .card h3 {
+            font-size: 1.4rem;
+            color: var(--dark);
+            margin-bottom: 0.7rem;
+        }
+
+        /* Orari */
+        .orari-wrapper {
+            background-color: var(--blue);
+            border: 2.5px solid var(--dark);
+            border-radius: 28px;
+            padding: 2.8rem;
+            box-shadow: 6px 6px 0px var(--dark);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .orari-box {
+            background: var(--white);
+            border: 2px solid var(--dark);
+            border-radius: 18px;
+            padding: 1.5rem;
+        }
+
+        .orari-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.9rem 0;
+            border-bottom: 1.5px dashed #CBD5E1;
+            font-size: 1.1rem;
+        }
+
+        .orari-row:last-child {
+            border-bottom: none;
+        }
+
+        .orari-time {
+            font-family: 'Fredoka', sans-serif;
+            background: var(--yellow);
+            padding: 0.25rem 0.8rem;
+            border-radius: 50px;
+            border: 1.5px solid var(--dark);
+            color: var(--dark);
+        }
+
+        /* Prezzi */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 2rem;
+            align-items: stretch;
+        }
+
+        .price-card {
+            background: var(--white);
+            border: 2.5px solid var(--dark);
+            border-radius: 24px;
+            padding: 2.2rem;
+            box-shadow: 5px 5px 0px var(--dark);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        .price-card.featured {
+            background-color: var(--yellow-soft);
+        }
+
+        .price-tag {
+            font-family: 'Fredoka', sans-serif;
+            font-size: 2.8rem;
+            color: var(--dark);
+            margin: 0.8rem 0;
+        }
+
+        .price-tag small {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: var(--text);
+        }
+
+        .price-features {
+            list-style: none;
+            margin: 1.2rem 0 1.8rem;
+        }
+
+        .price-features li {
+            padding: 0.45rem 0;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        /* Dove siamo & Contatti */
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 2.5rem;
+            align-items: stretch;
+        }
+
+        .contact-card {
+            background-color: var(--pink);
+            background: linear-gradient(180deg, #FFF3F6 0%, #FFE4EC 100%);
+            border: 2.5px solid var(--dark);
+            border-radius: 24px;
+            padding: 2.2rem;
+            box-shadow: 5px 5px 0px var(--dark);
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.4rem;
+            background: var(--white);
+            padding: 1rem;
+            border-radius: 16px;
+            border: 2px solid var(--dark);
+        }
+
+        .contact-item a {
+            color: var(--dark);
+            font-weight: 700;
+            text-decoration: none;
+            word-break: break-word;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        .map-frame {
+            border: 2.5px solid var(--dark);
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 5px 5px 0px var(--dark);
+            min-height: 360px;
+        }
+
+        .map-frame iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 360px;
+            border: 0;
+            display: block;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: var(--white);
+            text-align: center;
+            padding: 2.5rem 5%;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            opacity: 0.85;
+            font-size: 0.95rem;
+            margin-bottom: 0.4rem;
+        }
+
+        /* Bottone WhatsApp fisso in basso a destra */
+        .floating-wa {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            background-color: #25D366;
+            color: var(--white);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            text-decoration: none;
+            border: 2.5px solid var(--dark);
+            box-shadow: 3px 4px 0px var(--dark);
+            z-index: 999;
+            transition: transform 0.2s;
+        }
+
+        .floating-wa:hover {
+            transform: scale(1.08);
+        }
+
+        /* Responsive Mobile */
+        @media (max-width: 850px) {
+            .hero-container, .orari-wrapper, .location-grid {
+                grid-template-columns: 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+            .hero {
+                text-align: center;
+                padding-top: 2.5rem;
+            }
+            .hero-buttons {
+                justify-content: center;
+            }
+            .mascotte-img {
+                width: 280px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Barra di navigazione -->
+    <header>
+        <a href="#" class="logo-link">
+            <img src="logo.png" alt="Il Giardino delle Idee Logo" class="logo-img">
+        </a>
+        <ul class="nav-links">
+            <li><a href="#chi-siamo">Chi siamo</a></li>
+            <li><a href="#orari">Orari</a></li>
+            <li><a href="#prezzi">Prezzi</a></li>
+            <li><a href="#dove-siamo">Dove siamo</a></li>
+            <li><a href="#contatti" class="btn-nav">Contattaci</a></li>
+        </ul>
+    </header>
+
+    <!-- Sezione Principale (Hero) -->
+    <div class="hero">
+        <div class="hero-container">
+            <div>
+                <span class="badge-hero">📍 Catino - Santo Spirito (Bari)</span>
+                <h1>Dove i compiti diventano semplici e le idee fioriscono!</h1>
+                <p>
+                    <strong>Il Giardino delle Idee</strong> è uno spazio accogliente dedicato al doposcuola, al supporto allo studio, ai laboratori creativi di arte e a piccoli eventi privati su richiesta.
+                </p>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/393462459905?text=Ciao!%20Vorrei%20avere%20informazioni%20sul%20doposcuola%20Il%20Giardino%20delle%20Idee." target="_blank" class="btn btn-whatsapp">
+                        💬 Scrivici su WhatsApp
+                    </a>
+                    <a href="#prezzi" class="btn btn-secondary">
+                        Scopri i pacchetti
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="mascotte.png" alt="Mascotte Il Giardino delle Idee" class
