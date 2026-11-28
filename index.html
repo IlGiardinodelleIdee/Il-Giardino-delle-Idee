@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Il Giardino delle Idee | Doposcuola, Laboratori ed Eventi a Bari</title>
+    <meta name="description" content="Il Giardino delle Idee a Catino - Santo Spirito (Bari): doposcuola, supporto allo studio, laboratori creativi di arte ed eventi privati su richiesta.">
+    <!-- Font Google arrotondati e accoglienti -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Palette colori estratta dalle tue immagini */
+            --mint: #89C9A3;
+            --mint-light: #EBF7F0;
+            --yellow: #FDF099;
+            --yellow-soft: #FFFBE0;
+            --pink: #F5A3B8;
+            --lime: #C3DF8D;
+            --orange: #F9BE7C;
+            --coral: #EC4557;
+            --purple: #A593CB;
+            --blue: #BCE4EE;
+            --dark: #232825;
+            --text: #3B423E;
+            --white: #FFFFFF;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Nunito', sans-serif;
+            color: var(--text);
+            background-color: #FCFDFB;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, .nav-links a, .btn {
+            font-family: 'Fredoka', sans-serif;
+        }
+
+        /* Navbar */
+        header {
+            background-color: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(8px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid var(--mint);
+            padding: 0.7rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+        }
+
+        .logo-link {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .logo-img {
+            height: 58px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1.5rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            font-size: 1.05rem;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--coral);
+        }
+
+        .btn-nav {
+            background-color: var(--mint);
+            color: var(--dark) !important;
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            border: 2px solid var(--dark);
+            box-shadow: 2px 3px 0px var(--dark);
+            transition: transform 0.15s;
+        }
+
+        .btn-nav:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--yellow-soft) 0%, var(--mint-light) 100%);
+            padding: 4rem 5% 5rem;
+            border-bottom: 3px solid var(--dark);
+        }
+
+        .hero-container {
+            max-width: 1150px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .badge-hero {
+            display: inline-block;
+            background-color: var(--yellow);
+            color: var(--dark);
+            font-family: 'Fredoka', sans-serif;
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            border: 2px solid var(--dark);
+            font-size: 0.95rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.2rem, 4vw, 3.2rem);
+            color: var(--dark);
+            line-height: 1.15;
+            margin-bottom: 1.2rem;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            margin-bottom: 2rem;
+            color: var(--text);
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.85rem 1.7rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border: 2.5px solid var(--dark);
+            box-shadow: 4px 4px 0px var(--dark);
+            transition: all 0.15s ease;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 6px 6px 0px var(--dark);
+        }
+
+        .btn-whatsapp {
+            background-color: var(--mint);
+            color: var(--dark);
+        }
+
+        .btn-secondary {
+            background-color: var(--white);
+            color: var(--dark);
+        }
+
+        .hero-visual {
+            text-align: center;
+            position: relative;
+        }
+
+        .mascotte-img {
+            max-width: 100%;
+            width: 390px;
+            height: auto;
+            filter: drop-shadow(0 12px 20px rgba(0,0,0,0.08));
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Sezioni generiche */
+        section {
+            padding: 4.5rem 5%;
+            max-width: 1150px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title span {
+            display: inline-block;
+            padding: 0.3rem 0.9rem;
+            border-radius: 50px;
+            border: 2px solid var(--dark);
+            font-family: 'Fredoka', sans-serif;
+            font-size: 0.9rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .section-title h2 {
+            font-size: clamp(1.8rem, 3vw, 2.5rem);
+            color: var(--dark);
+        }
+
+        /* Chi Siamo & Attività */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.8rem;
+        }
+
+        .card {
+            background: var(--white);
+            border: 2.5px solid var(--dark);
+            border-radius: 24px;
+            padding: 2rem;
+            box-shadow: 5px 5px 0px var(--dark);
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+        }
+
+        .card-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 16px;
+            border: 2px solid var(--dark);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.7rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .card h3 {
+            font-size: 1.4rem;
+            color: var(--dark);
+            margin-bottom: 0.7rem;
+        }
+
+        /* Orari */
+        .orari-wrapper {
+            background-color: var(--blue);
+            border: 2.5px solid var(--dark);
+            border-radius: 28px;
+            padding: 2.8rem;
+            box-shadow: 6px 6px 0px var(--dark);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .orari-box {
+            background: var(--white);
+            border: 2px solid var(--dark);
+            border-radius: 18px;
+            padding: 1.5rem;
+        }
+
+        .orari-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.9rem 0;
+            border-bottom: 1.5px dashed #CBD5E1;
+            font-size: 1.1rem;
+        }
+
+        .orari-row:last-child {
+            border-bottom: none;
+        }
+
+        .orari-time {
+            font-family: 'Fredoka', sans-serif;
+            background: var(--yellow);
+            padding: 0.25rem 0.8rem;
+            border-radius: 50px;
+            border: 1.5px solid var(--dark);
+            color: var(--dark);
+        }
+
+        /* Prezzi */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 2rem;
+            align-items: stretch;
+        }
+
+        .price-card {
+            background: var(--white);
+            border: 2.5px solid var(--dark);
+            border-radius: 24px;
+            padding: 2.2rem;
+            box-shadow: 5px 5px 0px var(--dark);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        .price-card.featured {
+            background-color: var(--yellow-soft);
+        }
+
+        .price-tag {
+            font-family: 'Fredoka', sans-serif;
+            font-size: 2.8rem;
+            color: var(--dark);
+            margin: 0.8rem 0;
+        }
+
+        .price-tag small {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: var(--text);
+        }
+
+        .price-features {
+            list-style: none;
+            margin: 1.2rem 0 1.8rem;
+        }
+
+        .price-features li {
+            padding: 0.45rem 0;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        /* Dove siamo & Contatti */
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 2.5rem;
+            align-items: stretch;
+        }
+
+        .contact-card {
+            background-color: var(--pink);
+            background: linear-gradient(180deg, #FFF3F6 0%, #FFE4EC 100%);
+            border: 2.5px solid var(--dark);
+            border-radius: 24px;
+            padding: 2.2rem;
+            box-shadow: 5px 5px 0px var(--dark);
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.4rem;
+            background: var(--white);
+            padding: 1rem;
+            border-radius: 16px;
+            border: 2px solid var(--dark);
+        }
+
+        .contact-item a {
+            color: var(--dark);
+            font-weight: 700;
+            text-decoration: none;
+            word-break: break-word;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        .map-frame {
+            border: 2.5px solid var(--dark);
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 5px 5px 0px var(--dark);
+            min-height: 360px;
+        }
+
+        .map-frame iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 360px;
+            border: 0;
+            display: block;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: var(--white);
+            text-align: center;
+            padding: 2.5rem 5%;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            opacity: 0.85;
+            font-size: 0.95rem;
+            margin-bottom: 0.4rem;
+        }
+
+        /* Bottone WhatsApp fisso in basso a destra */
+        .floating-wa {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            background-color: #25D366;
+            color: var(--white);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            text-decoration: none;
+            border: 2.5px solid var(--dark);
+            box-shadow: 3px 4px 0px var(--dark);
+            z-index: 999;
+            transition: transform 0.2s;
+        }
+
+        .floating-wa:hover {
+            transform: scale(1.08);
+        }
+
+        /* Responsive Mobile */
+        @media (max-width: 850px) {
+            .hero-container, .orari-wrapper, .location-grid {
+                grid-template-columns: 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+            .hero {
+                text-align: center;
+                padding-top: 2.5rem;
+            }
+            .hero-buttons {
+                justify-content: center;
+            }
+            .mascotte-img {
+                width: 280px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Barra di navigazione -->
+    <header>
+        <a href="#" class="logo-link">
+            <img src="logo.png" alt="Il Giardino delle Idee Logo" class="logo-img">
+        </a>
+        <ul class="nav-links">
+            <li><a href="#chi-siamo">Chi siamo</a></li>
+            <li><a href="#orari">Orari</a></li>
+            <li><a href="#prezzi">Prezzi</a></li>
+            <li><a href="#dove-siamo">Dove siamo</a></li>
+            <li><a href="#contatti" class="btn-nav">Contattaci</a></li>
+        </ul>
+    </header>
+
+    <!-- Sezione Principale (Hero) -->
+    <div class="hero">
+        <div class="hero-container">
+            <div>
+                <span class="badge-hero">📍 Catino - Santo Spirito (Bari)</span>
+                <h1>Dove i compiti diventano semplici e le idee fioriscono!</h1>
+                <p>
+                    <strong>Il Giardino delle Idee</strong> è uno spazio accogliente dedicato al doposcuola, al supporto allo studio, ai laboratori creativi di arte e a piccoli eventi privati su richiesta.
+                </p>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/393462459905?text=Ciao!%20Vorrei%20avere%20informazioni%20sul%20doposcuola%20Il%20Giardino%20delle%20Idee." target="_blank" class="btn btn-whatsapp">
+                        💬 Scrivici su WhatsApp
+                    </a>
+                    <a href="#prezzi" class="btn btn-secondary">
+                        Scopri i pacchetti
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="mascotte.png" alt="Mascotte Il Giardino delle Idee" class="mascotte-img">
+            </div>
+        </div>
+    </div>
+
+    <!-- Chi Siamo e Attività -->
+    <section id="chi-siamo">
+        <div class="section-title">
+            <span style="background-color: var(--lime);">CHI SIAMO</span>
+            <h2>Un luogo pensato per crescere con serenità</h2>
+        </div>
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon" style="background-color: var(--mint);">📚</div>
+                <h3>Doposcuola e Supporto allo Studio</h3>
+                <p>Accompagniamo bambini e ragazzi nello svolgimento dei compiti pomeridiani, aiutandoli a costruire un metodo di studio efficace e autonomo in un ambiente sereno e stimolante.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon" style="background-color: var(--orange);">🎨</div>
+                <h3>Laboratori Creativi di Arte</h3>
+                <p>Percorsi artistici e manuali per singoli o piccoli gruppi su richiesta, pensati per stimolare fantasia, manualità ed espressione creativa fuori dagli schermi.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon" style="background-color: var(--purple);">🎈</div>
+                <h3>Eventi Privati e Compleanni</h3>
+                <p>Su richiesta concediamo il nostro spazio intimo e riservato per feste di compleanno e piccole ricorrenze familiari su invito (fino a un massimo di 20 partecipanti).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Orari -->
+    <section id="orari">
+        <div class="orari-wrapper">
+            <div>
+                <span style="display:inline-block; background: var(--white); border: 2px solid var(--dark); padding: 0.3rem 0.9rem; border-radius: 50px; font-family: 'Fredoka', sans-serif; margin-bottom: 0.8rem;">🕒 QUANDO TROVARCI</span>
+                <h2 style="font-size: 2.2rem; color: var(--dark); margin-bottom: 1rem;">I nostri orari di apertura</h2>
+                <p style="font-size: 1.05rem;">Siamo aperti tutti i pomeriggi dal lunedì al venerdì per accompagnare i ragazzi dopo l'uscita da scuola. Hai esigenze particolari o vuoi organizzare un laboratorio o un compleanno nel weekend? Contattaci!</p>
+            </div>
+            <div class="orari-box">
+                <div class="orari-row">
+                    <strong>Lunedì – Venerdì</strong>
+                    <span class="orari-time">15:00 – 19:30</span>
+                </div>
+                <div class="orari-row">
+                    <strong>Sabato</strong>
+                    <span class="orari-time" style="background-color: var(--pink);">Su richiesta *</span>
+                </div>
+                <div class="orari-row">
+                    <strong>Domenica</strong>
+                    <span>Chiuso</span>
+                </div>
+                <p style="font-size: 0.88rem; margin-top: 0.8rem; color: #555;">* Apertura il sabato disponibile su prenotazione con piccolo supplemento.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prezzi -->
+    <section id="prezzi">
+        <div class="section-title">
+            <span style="background-color: var(--yellow);">TARIFFE CHIARE</span>
+            <h2>Pacchetti e Prezzi</h2>
+        </div>
+        <div class="pricing-grid">
+            <div class="price-card featured">
+                <div>
+                    <span style="background: var(--mint); border: 1.5px solid var(--dark); padding: 0.2rem 0.8rem; border-radius: 50px; font-family: 'Fredoka', sans-serif; font-size: 0.85rem;">PIÙ SCELTO</span>
+                    <h3 style="font-size: 1.5rem; margin-top: 0.8rem;">Abbonamento Mensile</h3>
+                    <div class="price-tag">220 € <small>/ mese</small></div>
+                    <p>Ideale per chi cerca continuità e un punto di riferimento fisso ogni pomeriggio.</p>
+                    <ul class="price-features">
+                        <li>✅ Frequenza dal lunedì al venerdì (15:00 - 19:30)</li>
+                        <li>✅ Supporto quotidiano ai compiti e metodo di studio</li>
+                        <li>✅ Inserimento in piccoli gruppi seguiti con cura</li>
+                    </ul>
+                </div>
+                <a href="https://wa.me/393462459905?text=Ciao!%20Vorrei%20informazioni%20sull'abbonamento%20Mensile%20da%20220%E2%82%AC." target="_blank" class="btn btn-whatsapp" style="justify-content: center;">Prenota il posto</a>
+            </div>
+
+            <div class="price-card">
+                <div>
+                    <span style="background: var(--blue); border: 1.5px solid var(--dark); padding: 0.2rem 0.8rem; border-radius: 50px; font-family: 'Fredoka', sans-serif; font-size: 0.85rem;">FLESSIBILE</span>
+                    <h3 style="font-size: 1.5rem; margin-top: 0.8rem;">Pacchetto 10 Ingressi</h3>
+                    <div class="price-tag">100 € <small>/ 10 ingressi</small></div>
+                    <p>Perfetto per chi ha bisogno di supporto solo in alcuni giorni o prima delle verifiche.</p>
+                    <ul class="price-features">
+                        <li>✅ Massima libertà di scelta dei giorni</li>
+                        <li>✅ Valido per aiuto compiti e supporto allo studio</li>
+                        <li>✅ Nessun vincolo mensile fisso</li>
+                    </ul>
+                </div>
+                <a href="https://wa.me/393462459905?text=Ciao!%20Vorrei%20informazioni%20sul%20Pacchetto%2010%20ingressi%20da%20100%E2%82%AC." target="_blank" class="btn btn-secondary" style="justify-content: center;">Richiedi pacchetto</a>
+            </div>
+
+            <div class="price-card">
+                <div>
+                    <span style="background: var(--orange); border: 1.5px solid var(--dark); padding: 0.2rem 0.8rem; border-radius: 50px; font-family: 'Fredoka', sans-serif; font-size: 0.85rem;">SU MISURA</span>
+                    <h3 style="font-size: 1.5rem; margin-top: 0.8rem;">Laboratori & Eventi</h3>
+                    <div class="price-tag" style="font-size: 2.1rem; padding: 0.45rem 0;">Su richiesta</div>
+                    <p>Soluzioni personalizzate per attività artistiche o feste private.</p>
+                    <ul class="price-features">
+                        <li>🎨 Laboratori creativi di arte (singoli o piccoli gruppi)</li>
+                        <li>🎂 Concessione sala per feste e compleanni privati</li>
+                        <li>📅 Possibilità di apertura il sabato su richiesta</li>
+                    </ul>
+                </div>
+                <a href="https://wa.me/393462459905?text=Ciao!%20Vorrei%20un%20preventivo%20per%20laboratori%20creativi%20o%20un%20evento%20privato." target="_blank" class="btn btn-secondary" style="justify-content: center;">Chiedi informazioni</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dove Siamo e Contatti -->
+    <section id="dove-siamo">
+        <div class="section-title">
+            <span style="background-color: var(--pink);">DOVE SIAMO E CONTATTI</span>
+            <h2>Vieni a trovarci a Catino - Santo Spirito</h2>
+        </div>
+        <div class="location-grid" id="contatti">
+            <div class="contact-card">
+                <h3 style="font-size: 1.6rem; margin-bottom: 1.2rem; color: var(--dark);">I nostri recapiti</h3>
+                
+                <div class="contact-item">
+                    <span style="font-size: 1.5rem;">📍</span>
+                    <div>
+                        <strong>Indirizzo:</strong><br>
+                        Viale Caravella 17-19<br>
+                        Catino - Santo Spirito, Bari (BA)
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span style="font-size: 1.5rem;">💬</span>
+                    <div>
+                        <strong>Telefono & WhatsApp:</strong><br>
+                        <a href="https://wa.me/393462459905" target="_blank">+39 346 245 9905</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span style="font-size: 1.5rem;">✉️</span>
+                    <div>
+                        <strong>Email:</strong><br>
+                        <a href="mailto:info.giardinodelleidee@gmail.com">info.giardinodelleidee@gmail.com</a>
+                    </div>
+                </div>
+
+                <a href="https://wa.me/393462459905?text=Ciao!%20Vorrei%20prenotare%20una%20visita%20al%20Giardino%20delle%20Idee." target="_blank" class="btn btn-whatsapp" style="width: 100%; justify-content: center; margin-top: 0.5rem;">
+                    Scrivici ora su WhatsApp
+                </a>
+            </div>
+
+            <div class="map-frame">
+                <iframe 
+                    src="https://maps.google.com/maps?q=Viale%20Caravella%2017,%2070127%20Bari%20BA&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Mappa Il Giardino delle Idee - Viale Caravella 17-19 Bari">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>Il Giardino delle Idee</strong> – Doposcuola, Laboratori Creativi ed Eventi</p>
+        <p>Viale Caravella 17-19, Catino - Santo Spirito (Bari) | P.IVA 09113700729</p>
+        <p style="font-size: 0.85rem; margin-top: 1rem; opacity: 0.7;">© 2026 Il Giardino delle Idee. Tutti i diritti riservati.</p>
+    </footer>
+
+    <!-- Icona WhatsApp flottante -->
+    <a href="https://wa.me/393462459905?text=Ciao!%20Vorrei%20avere%20informazioni." target="_blank" class="floating-wa" title="Contattaci su WhatsApp">
+        💬
+    </a>
+
+</body>
+</html>
